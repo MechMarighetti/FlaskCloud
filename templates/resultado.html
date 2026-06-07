@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block heading %}Resultado{% endblock %}
+{% block content %}
+<span>No saben lo lejos que estoy de entender esto.</span>
+<h2>Datos recibidos</h2>
+<p>Nombre: {{ nombre }}</p>
+<p>Email: {{ email }}</p>
+<p>Sector: {{ sector }}</p>
+<p>Edad: {{ edad | edadify }}</p>
+<p>Opción seleccionada: {{ opcion }}</p>
+<p>Opción opcional: {{ 'YEAH' if opcional else 'NOPE' }}</p>
+<p>Comentarios: {{ comentarios }}</p>
+
+{% endblock %}

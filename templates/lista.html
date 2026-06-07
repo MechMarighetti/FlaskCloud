@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Lista de respuestas ({{ items|length }} registros)</h2>
+
+{% if items %}
+    {% for res in items %}
+        <div style="border: 1px solid #ccc; margin: 10px; padding: 10px;">
+            <p><strong>Nombre:</strong> {{ res.nombre }}</p>
+            <p><strong>Email:</strong> {{ res.email }}</p>
+            <p><strong>Sector:</strong> {{ res.sector }}</p>
+            <p><strong>Edad:</strong> {{ res.edad }}</p>
+            <p><strong>Opción:</strong> {{ res.opcion }}</p>
+            <p><strong>Opcional:</strong> {{ "Sí" if res.opcional else "No" }}</p>
+            <p><strong>Comentarios:</strong> {{ res.comentarios }}</p>
+        </div>
+        <hr>
+    {% endfor %}
+{% else %}
+    <p>No hay respuestas guardadas aún.</p>
+{% endif %}
+
+<a href="{{ url_for('formulario') }}">← Volver al formulario</a>
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block title %}Formulario de registro{% endblock %}
+
+{% block content %}
+<h2>Formulario de registro</h2>
+<form method="POST">
+  
+	Nombre: <input type="text" name="nombre"><br>
+	Email: <input type="email" name="email"><br>
+    Sector: <input type="text" name="sector"><br>
+    Edad: <input type="number" name="edad" min="0" max="120"><br>
+    Comentarios: <textarea name="comentarios"></textarea><br>
+    Optional: <input type="checkbox" name="opcional"><br>
+    Obligatorio: Qué tipo de usuario sos?
+    
+    <input type="radio" name="opcion" value="temprano" checked> Early Bird
+    <input type="radio" name="opcion" value="tarde"> Night Owl
+    <input type="radio" name="opcion" value="mediodia"> Midday Monster<br>
+
+    input type button:
+    <input type="button" class="btn btn-primary" value="{{ ':rocket:' | emojify }} " onclick="alert('¡Atención! La autora de este sitio es Mercedes Marighetti.')"><br>
+    
+	<input type="submit" class="btn btn-success" value="Enviar">
+</form>
+{% endblock %}

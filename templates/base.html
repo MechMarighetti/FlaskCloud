@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    {% block head %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <title>{% block title %}{% endblock %} - A little Flask App</title>
+    {% endblock %}
+</head>
+<body>
+    <h1>{% block heading %}
+        A little Flask App that wants your data :) {% endblock %}</h1>
+	{% block content %}{% endblock %}
+
+    {% block footer %}
+        It really is a little webpage.
+        Made with love and zero AI by Mech.
+        {% endblock %}
+</body>
+</html>
