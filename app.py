@@ -55,6 +55,9 @@ def lista():
     # ✅ Simplemente pasamos la lista completa
     return render_template('lista.html', items=lista_respuestas)
 
+app.static_folder = 'static'
+app.template_folder = 'templates'
+
 
 @app.template_filter('emojify')
 def emoji_filter(s):
@@ -66,4 +69,4 @@ def edad_filter(edad):
 
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(debug=True, host='0.0.0.0')

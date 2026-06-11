@@ -11,4 +11,6 @@
 <p>Opción opcional: {{ 'YEAH' if opcional else 'NOPE' }}</p>
 <p>Comentarios: {{ comentarios }}</p>
 
+<a href="{{ url_for('formulario') }}">← Volver al formulario</a>
+<a href="{{ url_for('lista') }}">Ver todas las respuestas →</a>
 {% endblock %}

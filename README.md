@@ -17,7 +17,7 @@ A minimal Flask application scaffold for the FlaskCloud workspace.
 ## Run
 
 ```powershell
-python run.py
+python app.py
 ```
 
-Then visit `http://127.0.0.1:5000/`.
+Then visit `http://127.0.0.1:8000/`.
